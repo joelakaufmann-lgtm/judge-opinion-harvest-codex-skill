@@ -1,0 +1,4 @@
+interface:
+  display_name: "Judge Opinion Harvest"
+  short_description: "Harvest a judge opinion corpus"
+  default_prompt: "Use $judge-opinion-harvest to compile a judge opinion corpus from PACER Court Search and Lexis."
